@@ -8,7 +8,7 @@ A small React + Tailwind dashboard that fetches coin market data from the CoinGe
 2. `cd crypto-dashboard`
 3. `npm install` (or `yarn`)
 4. `npm run dev` — open `http://localhost:5173` (Vite default)
-5. `npm test` — run tests
+5. `npm run test` — run tests
 
 > This project uses the public CoinGecko API (no API key). If rate-limited while testing, reduce `per_page` in `useCoins`.
 
@@ -20,7 +20,6 @@ A small React + Tailwind dashboard that fetches coin market data from the CoinGe
 - **State**: local component state + custom hook `useCoins` — adequate for demo. For larger app, use React Query or SWR for caching and server-state management.
 
 ### Simplifications made for the exercise
-- No pagination UI (only fetches first page). Add pagination/infinite-scroll for production.
 - Minimal responsive adjustments — table wraps on small screens.
 - Single file components for clarity; in production split into smaller modules per feature.
 
@@ -28,6 +27,7 @@ A small React + Tailwind dashboard that fetches coin market data from the CoinGe
 - I used ChatGPT to:
   - Sketch the initial component structure and file tree.
   - Draft the README and test example.
+  - test case handling
 - **How I validated AI output**:
   - Verified all code compiles locally in a Vite environment.
   - Ran the test suite and manually exercised the UI (search, filter, sort).
@@ -44,9 +44,5 @@ A small React + Tailwind dashboard that fetches coin market data from the CoinGe
 - Add E2E tests (Cypress or Playwright) for key user flows.
 - Monitoring: Sentry for runtime errors and telemetry.
 
-## Notes & next steps
-- Add pagination / infinite-scroll.
-- Add a chart per coin (sparklines) using a lightweight chart lib.
-- Add user preferences settings page (theme, default sort, currency).
 
 ---
